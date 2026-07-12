@@ -1,0 +1,12 @@
+test,statistic,p_value,effect_size,effect_size_name,n,significant_at_0.05
+Welch t-test: Fear vs Greed Closed PnL,4.1746315490669605,3.392052344914247e-05,0.3222610776902815,Cohen's d (Fear - Greed),678,True
+One-way ANOVA: Closed PnL across sentiment classes,4.597042667976127,0.0011270398302961268,0.02260688234095517,Eta squared,800,True
+Kruskal-Wallis: Closed PnL across sentiment classes,18.269853614170188,0.001092879580750118,,Not reported,800,True
+Pearson correlation: sentiment value vs Closed PnL,-0.13194954866225347,0.0001820992601104082,-0.13194954866225347,Pearson r,800,True
+Spearman correlation: sentiment value vs Closed PnL,-0.1311437354206398,0.00019955382556726648,-0.1311437354206398,Spearman rho,800,True
+Pearson correlation: sentiment value vs Absolute Size USD,-0.05011051737412167,0.15677171332736303,-0.05011051737412167,Pearson r,800,False
+Spearman correlation: sentiment value vs Absolute Size USD,-0.024804066531357576,0.4835678176708655,-0.024804066531357576,Spearman rho,800,False
+Pearson correlation: sentiment value vs Win indicator,-0.10706260212871387,0.0024280092129235157,-0.10706260212871387,Pearson r,800,True
+Spearman correlation: sentiment value vs Win indicator,-0.10774937917264507,0.002275220637865986,-0.10774937917264507,Spearman rho,800,True
+Pearson correlation: sentiment value vs Position-size multiple,-0.04014983724677797,0.4168998471430676,-0.04014983724677797,Pearson r,411,False
+Spearman correlation: sentiment value vs Position-size multiple,0.025235923075984597,0.60995734326715,0.025235923075984597,Spearman rho,411,False

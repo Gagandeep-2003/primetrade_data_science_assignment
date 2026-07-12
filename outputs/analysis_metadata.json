@@ -1,0 +1,60 @@
+{
+  "configuration": {
+    "min_trades_per_account_regime": 10,
+    "min_trades_for_consistency": 10,
+    "alpha": 0.05,
+    "pnl_plot_quantiles": [
+      0.01,
+      0.99
+    ],
+    "random_seed": 42
+  },
+  "statistical_test_details": {
+    "fear_vs_greed": {
+      "fear_n": 367,
+      "greed_n": 311,
+      "fear_mean": 4.685658804900185,
+      "greed_mean": -4.801522760467297,
+      "t_statistic": 4.1746315490669605,
+      "p_value": 3.392052344914247e-05,
+      "cohen_d": 0.3222610776902815
+    },
+    "anova": {
+      "statistic": 4.597042667976127,
+      "p_value": 0.0011270398302961268,
+      "eta_squared": 0.02260688234095517
+    },
+    "kruskal": {
+      "statistic": 18.269853614170188,
+      "p_value": 0.001092879580750118
+    },
+    "corr_Closed PnL": {
+      "pearson_r": -0.13194954866225347,
+      "pearson_p": 0.0001820992601104082,
+      "spearman_r": -0.1311437354206398,
+      "spearman_p": 0.00019955382556726648,
+      "n": 800
+    },
+    "corr_Absolute Size USD": {
+      "pearson_r": -0.05011051737412167,
+      "pearson_p": 0.15677171332736303,
+      "spearman_r": -0.024804066531357576,
+      "spearman_p": 0.4835678176708655,
+      "n": 800
+    },
+    "corr_Win indicator": {
+      "pearson_r": -0.10706260212871387,
+      "pearson_p": 0.0024280092129235157,
+      "spearman_r": -0.10774937917264507,
+      "spearman_p": 0.002275220637865986,
+      "n": 800
+    },
+    "corr_Position-size multiple": {
+      "pearson_r": -0.04014983724677797,
+      "pearson_p": 0.4168998471430676,
+      "spearman_r": 0.025235923075984597,
+      "spearman_p": 0.60995734326715,
+      "n": 411
+    }
+  }
+}

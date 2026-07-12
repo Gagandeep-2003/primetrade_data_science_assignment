@@ -1,0 +1,2 @@
+total_trades,matched_sentiment_trades,unique_accounts,unique_coins,date_min,date_max,total_closed_pnl,average_closed_pnl,median_closed_pnl,total_fees,overall_win_rate,total_size_usd
+800,800,30,3,2024-01-01T02:09:00,2024-02-09T23:44:00,190.1313213002905,0.2376641516253631,-0.5728553334429383,564.1778839007532,0.48875,1128355.767801506
